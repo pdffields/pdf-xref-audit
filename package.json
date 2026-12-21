@@ -1,0 +1,35 @@
+{
+  "name": "pdf-xref-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & Node.js library auditing PDF cross-reference tables, startxref offsets, incremental %%EOF shadow revisions, and corrupted trailers offline.",
+  "type": "module",
+  "main": "./src/audit.mjs",
+  "exports": {
+    ".": "./src/audit.mjs"
+  },
+  "bin": {
+    "pdf-xref-audit": "./bin/pdf-xref-audit.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/audit.test.mjs"
+  },
+  "keywords": [
+    "pdf",
+    "xref",
+    "startxref",
+    "eof",
+    "repair",
+    "forensics",
+    "preflight",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pdffields/pdf-xref-audit.git"
+  },
+  "homepage": "https://www.pdffields.com/repair-pdf",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
